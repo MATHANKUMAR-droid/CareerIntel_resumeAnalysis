@@ -1,0 +1,30 @@
+CAREERINTEL TASK 2 - WINDOWS RUN COMMANDS
+
+1) Extract the ZIP.
+2) Open PowerShell in the extracted CareerIntel_Task2_Completed folder.
+3) Run:
+
+   python -m venv .venv
+   .venv\Scripts\Activate.ps1
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+
+4) Start the API:
+
+   uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+
+5) Open:
+
+   http://127.0.0.1:8000/docs
+
+6) In a second PowerShell window, run Task 2 tests:
+
+   .venv\Scripts\python.exe -m pytest -q tests/test_task2_pipeline.py
+
+7) Run synthetic resume evaluation:
+
+   .venv\Scripts\python.exe -m app.evaluation.evaluate_extraction
+
+Quick alternative: double-click RUN_WINDOWS.bat, RUN_TASK2_TESTS.bat and RUN_EVALUATION.bat.
+
+Python 3.10+ required; Python 3.11/3.12 recommended. The Task 2 API does not need Docker, PostgreSQL, a paid API key or an LLM endpoint.

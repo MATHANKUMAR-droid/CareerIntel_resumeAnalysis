@@ -1,0 +1,14 @@
+Job Title: Senior Data Analyst
+Organization: Example Life Sciences
+Location: Coimbatore, India
+Salary: INR 12,00,000 - 18,00,000
+
+Required Qualifications
+- Minimum 10 years of experience in data analytics or business intelligence.
+- Demonstrated experience leading cross-functional analytics initiatives.
+- Strong stakeholder communication and executive reporting capability.
+- Experience in pharmaceutical, biotechnology or clinical research environments.
+
+Preferred Qualifications
+- Experience with clinical operations or regulatory data.
+- Experience implementing enterprise data governance.
