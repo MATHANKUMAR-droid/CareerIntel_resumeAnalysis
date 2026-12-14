@@ -1,6 +1,33 @@
+<<<<<<< HEAD
 .venv/
 __pycache__/
 .pytest_cache/
 .env
 *.pyc
 outputs/*.tmp
+=======
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# Database
+*.db
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+>>>>>>> 1cbaf08a5854947ec07ec191ee8567bc8684fbfe

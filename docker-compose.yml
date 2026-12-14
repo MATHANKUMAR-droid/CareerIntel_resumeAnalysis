@@ -1,5 +1,6 @@
 services:
   postgres:
+<<<<<<< HEAD
     image: postgres:18
     environment:
       POSTGRES_DB: careerintel
@@ -23,3 +24,14 @@ services:
 volumes:
   pgdata:
   neo4jdata:
+=======
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: careerintel
+      POSTGRES_USER: careerintel
+      POSTGRES_PASSWORD: careerintel
+    ports: ["5432:5432"]
+    volumes: ["careerintel_pg:/var/lib/postgresql/data"]
+volumes:
+  careerintel_pg:
+>>>>>>> 1cbaf08a5854947ec07ec191ee8567bc8684fbfe
